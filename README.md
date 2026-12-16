@@ -25,34 +25,45 @@ I build practical systems that connect **electronics, firmware, and software**. 
 - **Hardware-to-software integration:** serial, UDP, HTTP, and LoRa communication, with data logging and simple operator tools.
 - **Useful prototypes:** weighing and inspection workflows that combine device calibration, pass/fail decisions, and saved records.
 
-## Selected projects
+## Recent builds
 
-| Project | What it does |
-| --- | --- |
-| [**Borewell Flow Monitoring & Automation**](https://github.com/bijit910/BBPL-Borewell-Automation) | Connects flowmeters and ESP devices to a WT32 gateway, display, and Flask dashboard, with offline data logging and relay interlocks. |
-| [**Smart Weighing & Bottle Inspection**](https://github.com/bijit910/BBPL_weight_balance) | Combines a WT32-connected scale with a Python application for calibrated weight checks, pass/fail outputs, and SQLite records. |
-| [**ESP32 LoRa Relay Control**](https://github.com/bijit910/MELPL_RX_TX) | Receives LoRa commands, controls a relay, acknowledges state, and supports a local hardware override. |
-| [**WT32 Ethernet P10 Display**](https://github.com/bijit910/WT32_ETH01_P10_INDICATION) | Serves live text to a networked P10 display from a lightweight HTTP endpoint. |
+This showcase refreshes hourly from all my public, non-fork repositories.
 
-## My toolkit
+<!-- AUTO-PROJECTS:START -->
+| Project | Primary language | Last push (UTC) | Description |
+| --- | --- | --- | --- |
+| [**MELPL_RX_TX**](https://github.com/bijit910/MELPL_RX_TX) | C++ | 2026-12-16 06:05:27 UTC | No description yet. |
+| [**WT32_ETH01_P10_INDICATION**](https://github.com/bijit910/WT32_ETH01_P10_INDICATION) | C++ | 2026-12-16 06:01:38 UTC | No description yet. |
+| [**BBPL-Borewell-Automation**](https://github.com/bijit910/BBPL-Borewell-Automation) | C++ | 2026-12-16 05:55:19 UTC | No description yet. |
+| [**BBPL_weight_balance**](https://github.com/bijit910/BBPL_weight_balance) | Python | 2026-12-16 05:45:07 UTC | No description yet. |
+<!-- AUTO-PROJECTS:END -->
+
+## Language constellation
 
 <div align="center">
 
-**A little animated stack, a lot of hands-on building**
+The animated stack and badges are generated from the primary languages GitHub detects in my public repositories.
 
-![C++](https://img.shields.io/badge/C%2B%2B-0B1220?style=for-the-badge&logo=cplusplus&logoColor=7CC7FF)
-![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=FFE873)
-![Flask](https://img.shields.io/badge/Flask-0B1220?style=for-the-badge&logo=flask&logoColor=FFFFFF)
-![Arduino](https://img.shields.io/badge/Arduino-0B1220?style=for-the-badge&logo=arduino&logoColor=00C7B7)
-![SQLite](https://img.shields.io/badge/SQLite-0B1220?style=for-the-badge&logo=sqlite&logoColor=8DD6F9)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-0B1220?style=for-the-badge&logo=raspberrypi&logoColor=C51A4A)
+<!-- AUTO-LANGUAGES:START -->
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=77C3FF&center=true&vCenter=true&width=820&lines=Building+connected+systems;Primary%20languages%20%20%2F%20%20C%2B%2B%20%C2%B7%20Python" alt="Animated primary language stack" /><br /><br />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<!-- AUTO-LANGUAGES:END -->
 
 </div>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=bijit910&show_icons=true&hide_border=true&bg_color=0B1020&title_color=8B9DFF&text_color=DCE6F1&icon_color=77C3FF" alt="Bijit's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bijit910&layout=compact&hide_border=true&bg_color=0B1020&title_color=8B9DFF&text_color=DCE6F1" alt="Most-used languages across Bijit's public repositories" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bijit910&show_icons=true&include_all_commits=true&rank_icon=percentile&hide_border=true&border_radius=18&bg_color=0B1020&title_color=9B8CFF&text_color=DCE6F1&icon_color=77C3FF&cache_seconds=3600" alt="GitHub stats card with a violet and cyan glow" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bijit910&layout=donut-vertical&langs_count=8&hide_border=true&border_radius=18&bg_color=0B1020&title_color=9B8CFF&text_color=DCE6F1&icon_color=77C3FF&cache_seconds=3600" alt="Donut chart of languages in public repositories" />
+
+<br />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=bijit910&theme=tokyonight&hide_border=true&border_radius=18&background=0B1020&ring=9B8CFF&fire=77C3FF&currStreakLabel=77C3FF&sideNums=DCE6F1&currStreakNum=FFFFFF&sideLabels=AAB8D0&dates=7685A8" alt="GitHub contribution streak card" />
+
+<br />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bijit910&bg_color=0B1020&color=DCE6F1&line=9B8CFF&point=77C3FF&area=true&hide_border=true&radius=18" alt="GitHub contribution activity graph" />
 
 </div>
 
