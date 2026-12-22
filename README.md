@@ -32,10 +32,11 @@ This showcase refreshes hourly from all my public, non-fork repositories.
 <!-- AUTO-PROJECTS:START -->
 | Project | Primary language | Last push (UTC) | Description |
 | --- | --- | --- | --- |
+| [**EMC_WEIGHING_BALANCE**](https://github.com/bijit910/EMC_WEIGHING_BALANCE) | C++ | 2026-12-22 07:12:37 UTC | No description yet. |
+| [**Borewell_Automation**](https://github.com/bijit910/Borewell_Automation) | C++ | 2026-12-22 04:59:41 UTC | No description yet. |
 | [**zsh-alias-maker**](https://github.com/bijit910/zsh-alias-maker) | Python | 2026-12-19 07:49:26 UTC | No description yet. |
 | [**RX_TX_OHE**](https://github.com/bijit910/RX_TX_OHE) | C++ | 2026-12-16 06:05:27 UTC | No description yet. |
 | [**WT32_ETH01_P10_INDICATION**](https://github.com/bijit910/WT32_ETH01_P10_INDICATION) | C++ | 2026-12-16 06:01:38 UTC | No description yet. |
-| [**Borewell_Automation**](https://github.com/bijit910/Borewell_Automation) | C++ | 2026-12-16 05:55:19 UTC | No description yet. |
 | [**Smart_weighing_balance**](https://github.com/bijit910/Smart_weighing_balance) | Python | 2026-12-16 05:45:07 UTC | No description yet. |
 <!-- AUTO-PROJECTS:END -->
 
