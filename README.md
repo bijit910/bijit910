@@ -32,6 +32,7 @@ This showcase refreshes hourly from all my public, non-fork repositories.
 <!-- AUTO-PROJECTS:START -->
 | Project | Primary language | Last push (UTC) | Description |
 | --- | --- | --- | --- |
+| [**SCALE_TAPE_CALIBRATOR**](https://github.com/bijit910/SCALE_TAPE_CALIBRATOR) | Python | 2026-12-26 08:30:58 UTC | No description yet. |
 | [**EMC_WEIGHING_BALANCE**](https://github.com/bijit910/EMC_WEIGHING_BALANCE) | C++ | 2026-12-22 07:12:37 UTC | No description yet. |
 | [**Borewell_Automation**](https://github.com/bijit910/Borewell_Automation) | C++ | 2026-12-22 04:59:41 UTC | No description yet. |
 | [**zsh-alias-maker**](https://github.com/bijit910/zsh-alias-maker) | Python | 2026-12-19 07:49:26 UTC | No description yet. |
